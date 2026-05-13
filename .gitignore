@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+.env.*
+*.zip
+.DS_Store
+taobao_session.json
+screenshots/
+logs/
